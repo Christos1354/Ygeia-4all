@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="UTF-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'ygeia-lang':'"el"'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Ygeia-4all — Οδηγός Υγείας για όλους</title>
 <meta name="description" content="Δωρεάν οδηγός υγείας στα ελληνικά: περιγράψτε τι νιώθετε, σημάδια κινδύνου, τεστ αυτοελέγχου, προληπτικές εξετάσεις ανά ηλικία, ημερολόγιο πίεσης και σακχάρου.">
@@ -1805,7 +1806,7 @@ const store = {
   get(k,d){try{const v=localStorage.getItem('ygeia-'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
   set(k,v){try{localStorage.setItem('ygeia-'+k,JSON.stringify(v));return true}catch(e){return false}}
 };
-let LANG = store.get('lang', /^el/i.test(navigator.language||'el') ? 'el' : 'en'); // 13-10-2026: γλώσσα επισκέπτη / visitor's language
+let LANG = store.get('lang','el'); // 27-12-2026: πρώτα ελληνικά
 const L = (el,en) => LANG==='el'?el:en;
 const D = c => LANG==='el'?c.el:c.en;
 

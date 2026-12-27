@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'ep7-lang':'el'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>7 ημέρες με τον Επίκτητο</title>
 <meta name="description" content="Επτά ημέρες με τον Επίκτητο: ένα λόγιο, μια σκέψη και μία άσκηση την ημέρα, για μια πιο ήρεμη και ελεύθερη ζωή. Δωρεάν, χωρίς λογαριασμό.">
@@ -98,7 +99,7 @@ var KEY='ep7-v1';
 function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&typeof v==='object')return v}catch(e){}return {done:[],notes:{}}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 var S=load();if(!Array.isArray(S.done))S.done=[];if(!S.notes)S.notes={};
-var LANG=(function(){try{var l=localStorage.getItem('ep7-lang');if(l)return l}catch(e){}return /^el/i.test(navigator.language||'el')?'el':'en'})();
+var LANG=(function(){try{var l=localStorage.getItem('ep7-lang');if(l)return l}catch(e){}return 'el'})();
 function L(el,en){return LANG==='el'?el:en}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function $(id){return document.getElementById(id)}
