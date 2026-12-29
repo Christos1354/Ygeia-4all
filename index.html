@@ -1815,7 +1815,7 @@ const T = {
   t1:'Περιγράψτε τι νιώθετε',t1s:'Γράψτε ή πείτε το',t2:'Πού ενοχλεί;',t2s:'Διαλέξτε σημείο',t3:'Σημάδια που δεν αγνοούμε',t3s:'Πότε χρειάζεται γιατρός αμέσως',
   t4:'Τεστ & Μετρήσεις',t4s:'Διαβήτης, διάθεση, ύπνος…',t5:'Εξετάσεις ανά ηλικία',t5s:'Πρόληψη & εμβόλια',t6:'Ημερολόγιο υγείας',t6s:'Πίεση, σάκχαρο, βάρος',
   t7:'Για τον γιατρό',t7s:'Έτοιμη σελίδα',t8:'Φωτογραφίες δέρματος',t8s:'Ελιές & πληγές',t9:'Παθήσεις Α‑Ω',t9s:'Όλες οι πληροφορίες',t10:'Φάρμακα',t10s:'Τι κάνει κάθε φάρμακο',
-  sources:'Πηγές',help:'Πώς λειτουργεί',disc:'⚕️ Δεν είμαστε γιατροί και δεν αντικαθιστούμε τον γιατρό ή τον ψυχολόγο. Ο γιατρός έχει πάντα τον τελικό λόγο.',
+  sources:'Πηγές',help:'Πώς λειτουργεί',disc:'⚕️ Αυτή η εφαρμογή σας στηρίζει. Δεν είμαστε γιατροί και δεν αντικαθιστούμε τον γιατρό ή τον ψυχολόγο. Ο γιατρός έχει πάντα τον τελικό λόγο.',
   analyze:'Ανάλυση',clear:'Καθαρισμός',speak:'Μιλήστε',listening:'Σας ακούω…',check:'Έλεγχος',selected:'επιλεγμένα',
   results:'Αποτελέσματα',newcheck:'Νέος έλεγχος',savedoc:'Κρατήστε το για τον γιατρό',saved:'✅ Αποθηκεύτηκε στη σελίδα «Για τον γιατρό»',
   nomatch:'Δεν βρέθηκε αντιστοιχία. Δοκιμάστε με άλλα λόγια ή διαλέξτε σημείο του σώματος.',recog:'Αναγνωρίστηκαν',match:'αντιστοιχία',
@@ -1857,7 +1857,7 @@ const T = {
   t1:'Describe how you feel',t1s:'Type or say it',t2:'Where does it hurt?',t2s:'Pick a body area',t3:'Signs not to ignore',t3s:'When a doctor is urgent',
   t4:'Tests & Measures',t4s:'Diabetes, mood, sleep…',t5:'Check-ups by age',t5s:'Screening & vaccines',t6:'Health diary',t6s:'Blood pressure, sugar, weight',
   t7:'For the doctor',t7s:'Ready-made page',t8:'Skin photos',t8s:'Moles & wounds',t9:'Conditions A‑Z',t9s:'All the information',t10:'Medicines',t10s:'What each medicine does',
-  sources:'Sources',help:'How it works',disc:'⚕️ We are not doctors, and we do not replace your doctor or psychologist. The doctor always has the final word.',
+  sources:'Sources',help:'How it works',disc:'⚕️ This app is here to support you. We are not doctors, and we do not replace your doctor or psychologist. The doctor always has the final word.',
   analyze:'Analyse',clear:'Clear',speak:'Speak',listening:'Listening…',check:'Check',selected:'selected',
   results:'Results',newcheck:'New check',savedoc:'Keep it for the doctor',saved:'✅ Saved on the “For the doctor” page',
   nomatch:'No match found. Try other words or pick a body area.',recog:'Recognised',match:'match',
@@ -2067,7 +2067,7 @@ function vSoul(){
   <div class="card sage daily"><b>☀️ ${L('Η σκέψη της ημέρας','Thought for today')}</b><blockquote>«${esc(s.q)}»</blockquote><div class="sagewho">— ${esc(s.who)} · <i>${esc(s.src)}</i></div><p class="today">🌿 ${esc(s.t)}</p></div>
   ${SOUL_GROUPS.map(g=>`<h3 class="grp">${g[0]} ${L(g[1],g[2])}</h3><div class="alist">${g[3].split(' ').map(item).join('')}</div>`).join('')}
   <h3 class="grp">💭 ${L('Επίσης για τον νου και τον ύπνο','Also for mind and sleep')}</h3><div class="alist">${others.map(c=>item(c.id)).join('')}</div>
-  <p class="muted" style="margin:14px 4px">📜 ${L('Τα λόγια των φιλοσόφων δίνονται σε ελεύθερη απόδοση στα νέα ελληνικά, με την πηγή τους.','The philosophers’ words are given in free modern translation, with their source.')} · ${L('Έκδοση','Version')} 29-12-2026</p>
+  <p class="muted" style="margin:14px 4px">📜 ${L('Τα λόγια των φιλοσόφων δίνονται σε ελεύθερη απόδοση στα νέα ελληνικά, με την πηγή τους.','The philosophers’ words are given in free modern translation, with their source.')} · ${L('Έκδοση','Version')} 29-12-2026 (2η)</p>
   <div class="card soulsafe">💜 ${L('Αν σκέφτεστε να κάνετε κακό στον εαυτό σας, τα λόγια δεν αρκούν — χρειάζεστε άνθρωπο ειδικό, <b>τώρα</b>.','If you are thinking of harming yourself, words are not enough — you need a specialist, <b>now</b>.')} <button class="btn small" style="margin-top:8px" onclick="showCrisis()">💜 ${L('Βοήθεια τώρα','Help now')}</button></div>
   <p class="disc">${t('disc')}</p>
   <div class="dock"><button class="btn ghost small" onclick="go('')">↩ ${t('back')}</button><button class="btn violet" onclick="go('describe')">💬 ${t('t1')}</button></div>`;
